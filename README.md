@@ -22,3 +22,4 @@ Jika terlanjur:
 git rm --cached namafile
 git add namafile
 git commit -m "Re-add file with LFS"
+===========================================================================
